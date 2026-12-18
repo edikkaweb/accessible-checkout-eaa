@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%230c202a%22/%3E%3Cpath%20d%3D%22M8%206h16v20l-4-2-4%202-4-2-4%202z%22%20fill%3D%22%23ddea9a%22/%3E%3Cpath%20d%3D%22M11%2011h10m-10%204h10m-10%204h5%22%20stroke%3D%22%230c202a%22%20stroke-width%3D%222%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accessible checkout · Source and tests — Edikka</title>
+<meta name="description" content="Reproduce 30 baskets and repeated notification delivery using the engine from the Edikka accessible checkout lab.">
+<link rel="stylesheet" href="proof.css">
+<link rel="canonical" href="https://edikkaweb.github.io/accessible-checkout-eaa/index-en.html">
+<link rel="alternate" hreflang="fr" href="https://edikkaweb.github.io/accessible-checkout-eaa/">
+<link rel="alternate" hreflang="en" href="https://edikkaweb.github.io/accessible-checkout-eaa/index-en.html">
+<link rel="alternate" hreflang="x-default" href="https://edikkaweb.github.io/accessible-checkout-eaa/">
+</head>
+<body>
+<main>
+<nav aria-label="Language"><strong>EDIKKA · EAA</strong><a lang="fr" href="index.html">Français</a></nav>
+<section>
+<p>Evidence · Version 2 · 18 December 2026</p>
+<h1>Two missing replies. Two different outcomes.</h1>
+<p>A status check can reveal an approval or a decline. The model also shows what happens when the check is inconclusive.</p>
+<a class="cta" href="https://www.edikka.com/en/library/accessible-checkout-eaa#experiment">Compare both orders on Edikka</a>
+</section>
+<section>
+<h2>What do the 30 baskets test?</h2>
+<p>Five scenarios, three quantities and two delivery options. Each row represents six baskets. Count the payment requests sent, status checks and approvals. Both language files describe the same series.</p>
+<table>
+<caption>Expected result per basket after the prescribed steps</caption>
+<thead><tr><th scope="col">Scenario</th><th scope="col">Sent</th><th scope="col">Checks</th><th scope="col">Approvals</th></tr></thead>
+<tbody>
+<tr><th scope="row">Approval</th><td>1</td><td>0</td><td>1</td></tr>
+<tr><th scope="row">Decline, then retry</th><td>2</td><td>0</td><td>1</td></tr>
+<tr><th scope="row">Approval recovered</th><td>1</td><td>1</td><td>1</td></tr>
+<tr><th scope="row">Decline recovered, then retry</th><td>2</td><td>1</td><td>1</td></tr>
+<tr><th scope="row">Still unknown</th><td>1</td><td>1</td><td>0</td></tr>
+</tbody>
+</table>
+<p>The last scenario remains unresolved. Zero known approvals does not mean the payment was declined.</p>
+<h2>100 identical messages, one receipt</h2>
+<p>A separate test delivers the same confirmation to the model 100 times. It produces one receipt. This local in-memory test does not model a bank network, simultaneous requests or a compliance audit.</p>
+</section>
+<section>
+<h2>Reproduce the tests</h2>
+<p>With the files extracted and Node.js 22 installed, run <code>node replay.mjs</code>. The test compares expectations with computed results and verifies the engine digest.</p>
+<ul>
+<li><a href="results-en.json">Inspect the 30 results (JSON)</a></li>
+<li><a href="engine.mjs">View the simulation engine</a></li>
+<li><a href="app.mjs">View the Edikka interface code</a></li>
+<li><a href="replay.mjs">Review expectations and tests</a></li>
+<li><a href="SHA256SUMS">Verify the SHA-256 checksums</a></li>
+</ul>
+</section>
+<footer><p>Edikka · Bertrand Morel · No actual charges</p></footer>
+</main>
+</body>
+</html>

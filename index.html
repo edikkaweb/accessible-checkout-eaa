@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%230c202a%22/%3E%3Cpath%20d%3D%22M8%206h16v20l-4-2-4%202-4-2-4%202z%22%20fill%3D%22%23ddea9a%22/%3E%3Cpath%20d%3D%22M11%2011h10m-10%204h10m-10%204h5%22%20stroke%3D%22%230c202a%22%20stroke-width%3D%222%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paiement accessible · Sources et essais — Edikka</title>
+<meta name="description" content="Rejouez 30 paniers et la réception répétée du même message avec le moteur du labo de paiement accessible Edikka.">
+<link rel="stylesheet" href="proof.css">
+<link rel="canonical" href="https://edikkaweb.github.io/accessible-checkout-eaa/">
+<link rel="alternate" hreflang="fr" href="https://edikkaweb.github.io/accessible-checkout-eaa/">
+<link rel="alternate" hreflang="en" href="https://edikkaweb.github.io/accessible-checkout-eaa/index-en.html">
+<link rel="alternate" hreflang="x-default" href="https://edikkaweb.github.io/accessible-checkout-eaa/">
+</head>
+<body>
+<main>
+<nav aria-label="Langue"><strong>EDIKKA · EAA</strong><a lang="en" href="index-en.html">English</a></nav>
+<section>
+<p>Dossier de preuves · Version 2 · 18 décembre 2026</p>
+<h1>Deux paiements sans réponse. Deux issues différentes.</h1>
+<p>Une vérification peut retrouver un accord ou un refus. Le modèle permet aussi de vérifier ce qui se passe quand aucune réponse certaine ne revient.</p>
+<a class="cta" href="https://www.edikka.com/bibliotheque/paiement-accessible-eaa#experiment">Comparer les deux commandes sur Edikka</a>
+</section>
+<section>
+<h2>Que vérifient les 30 paniers ?</h2>
+<p>Cinq scénarios, trois quantités et deux modes de livraison. Chaque ligne représente six paniers. Comptez les demandes envoyées, les suivis du statut et les accords connus. Les deux fichiers de résultats traduisent la même série.</p>
+<table>
+<caption>Résultat attendu par panier après les étapes prévues</caption>
+<thead><tr><th scope="col">Scénario</th><th scope="col">Envois</th><th scope="col">Suivis</th><th scope="col">Accords</th></tr></thead>
+<tbody>
+<tr><th scope="row">Accord</th><td>1</td><td>0</td><td>1</td></tr>
+<tr><th scope="row">Refus puis reprise</th><td>2</td><td>0</td><td>1</td></tr>
+<tr><th scope="row">Accord retrouvé</th><td>1</td><td>1</td><td>1</td></tr>
+<tr><th scope="row">Refus retrouvé puis reprise</th><td>2</td><td>1</td><td>1</td></tr>
+<tr><th scope="row">Toujours inconnu</th><td>1</td><td>1</td><td>0</td></tr>
+</tbody>
+</table>
+<p>Le dernier scénario reste sans réponse. Zéro accord connu ne prouve pas un refus.</p>
+<h2>100 messages identiques, un reçu</h2>
+<p>Un essai distinct soumet 100 fois la même confirmation au modèle. Il produit un seul reçu. Ce test local en mémoire ne reproduit ni un réseau bancaire, ni des accès simultanés, ni un audit de conformité.</p>
+</section>
+<section>
+<h2>Reproduire les essais</h2>
+<p>Avec les fichiers extraits et Node.js 22, exécutez <code>node replay.mjs</code>. Le test compare ses attentes aux résultats calculés et vérifie l’empreinte du moteur.</p>
+<ul>
+<li><a href="results-fr.json">Examiner les 30 résultats (JSON)</a></li>
+<li><a href="engine.mjs">Lire le moteur de simulation</a></li>
+<li><a href="app.mjs">Lire le code de l’interface Edikka</a></li>
+<li><a href="replay.mjs">Consulter les attentes et les tests</a></li>
+<li><a href="SHA256SUMS">Vérifier les empreintes SHA-256</a></li>
+</ul>
+</section>
+<footer><p>Edikka · Bertrand Morel · Simulation sans débit</p></footer>
+</main>
+</body>
+</html>

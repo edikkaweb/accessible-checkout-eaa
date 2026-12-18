@@ -1,0 +1,763 @@
+{
+  "lang": "en",
+  "scope": "In-memory model. Both translations describe the same runs. No charges, payment provider or screen reader tests.",
+  "version": 2,
+  "simulated": true,
+  "engineSHA256": "86faef9e08a0588e41e1d58b9c2116be53a4ef70b14dd1ced4b091978e98ddbd",
+  "runs": [
+    {
+      "reference": "ED–060",
+      "scenario": "accepted",
+      "quantity": 1,
+      "deliveryEUR": 0,
+      "totalEUR": 24,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "accepted",
+      "quantity": 1,
+      "deliveryEUR": 4,
+      "totalEUR": 28,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "accepted",
+      "quantity": 2,
+      "deliveryEUR": 0,
+      "totalEUR": 48,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "accepted",
+      "quantity": 2,
+      "deliveryEUR": 4,
+      "totalEUR": 52,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "accepted",
+      "quantity": 3,
+      "deliveryEUR": 0,
+      "totalEUR": 72,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "accepted",
+      "quantity": 3,
+      "deliveryEUR": 4,
+      "totalEUR": 76,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "declined",
+      "quantity": 1,
+      "deliveryEUR": 0,
+      "totalEUR": 24,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "declined",
+      "quantity": 1,
+      "deliveryEUR": 4,
+      "totalEUR": 28,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "declined",
+      "quantity": 2,
+      "deliveryEUR": 0,
+      "totalEUR": 48,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "declined",
+      "quantity": 2,
+      "deliveryEUR": 4,
+      "totalEUR": 52,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "declined",
+      "quantity": 3,
+      "deliveryEUR": 0,
+      "totalEUR": 72,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "declined",
+      "quantity": 3,
+      "deliveryEUR": 4,
+      "totalEUR": 76,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 0,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-ok",
+      "quantity": 1,
+      "deliveryEUR": 0,
+      "totalEUR": 24,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-ok",
+      "quantity": 1,
+      "deliveryEUR": 4,
+      "totalEUR": 28,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-ok",
+      "quantity": 2,
+      "deliveryEUR": 0,
+      "totalEUR": 48,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-ok",
+      "quantity": 2,
+      "deliveryEUR": 4,
+      "totalEUR": 52,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-ok",
+      "quantity": 3,
+      "deliveryEUR": 0,
+      "totalEUR": 72,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-ok",
+      "quantity": 3,
+      "deliveryEUR": 4,
+      "totalEUR": 76,
+      "status": "confirmed",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-no",
+      "quantity": 1,
+      "deliveryEUR": 0,
+      "totalEUR": 24,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-no",
+      "quantity": 1,
+      "deliveryEUR": 4,
+      "totalEUR": 28,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-no",
+      "quantity": 2,
+      "deliveryEUR": 0,
+      "totalEUR": 48,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-no",
+      "quantity": 2,
+      "deliveryEUR": 4,
+      "totalEUR": 52,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-no",
+      "quantity": 3,
+      "deliveryEUR": 0,
+      "totalEUR": 72,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "lost-no",
+      "quantity": 3,
+      "deliveryEUR": 4,
+      "totalEUR": 76,
+      "status": "confirmed",
+      "requests": 2,
+      "checks": 1,
+      "confirmations": 1,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "declined"
+        },
+        {
+          "action": "review",
+          "attempt": 1,
+          "status": "ready"
+        },
+        {
+          "action": "send",
+          "attempt": 2,
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "pending",
+      "quantity": 1,
+      "deliveryEUR": 0,
+      "totalEUR": 24,
+      "status": "pending",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 0,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "pending",
+      "quantity": 1,
+      "deliveryEUR": 4,
+      "totalEUR": 28,
+      "status": "pending",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 0,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "pending",
+      "quantity": 2,
+      "deliveryEUR": 0,
+      "totalEUR": 48,
+      "status": "pending",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 0,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "pending",
+      "quantity": 2,
+      "deliveryEUR": 4,
+      "totalEUR": 52,
+      "status": "pending",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 0,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "pending",
+      "quantity": 3,
+      "deliveryEUR": 0,
+      "totalEUR": 72,
+      "status": "pending",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 0,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "reference": "ED–060",
+      "scenario": "pending",
+      "quantity": 3,
+      "deliveryEUR": 4,
+      "totalEUR": 76,
+      "status": "pending",
+      "requests": 1,
+      "checks": 1,
+      "confirmations": 0,
+      "events": [
+        {
+          "action": "send",
+          "attempt": 1,
+          "status": "unknown"
+        },
+        {
+          "action": "check",
+          "attempt": 1,
+          "status": "pending"
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "sent": 100,
+    "receipts": 1
+  }
+}

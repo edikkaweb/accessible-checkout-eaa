@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#0c202a;font:1rem/1.6 system-ui,sans-serif}main{max-width:51rem;margin:auto;padding:clamp(1.2rem,4vw,3rem)}
+nav,section{border-bottom:1px solid #abb8b4;padding:1.45rem 0}nav{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.08;letter-spacing:-.04em;margin:.3em 0}h2{font-size:1.42rem;line-height:1.25}
+strong,a{color:#405816}a{display:inline-block;padding:.65rem .1rem;text-underline-offset:.25em}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #005595;outline-offset:3px}
+.cta{background:#0c202a;color:white;padding:.9rem 1.4rem}code{overflow-wrap:anywhere}ul{padding-left:1.2rem}
+nav {flex-wrap:wrap;gap:1rem}
+nav a,.cta {min-height:44px}
+table {border-collapse:collapse; width:100%; table-layout:fixed; font-variant-numeric:tabular-nums}
+th,td {padding:.8rem .35rem; border-bottom:1px solid #abb8b4; overflow-wrap:anywhere; text-align:center}
+th:first-child {text-align:left;width:39%}
+caption {text-align:left;font-weight:600; padding-block:1rem}
+@media (max-width:38rem) {
+ table {font-size:.875rem}
+ th:first-child {width:33%}
+ th,td {padding:.6rem .14rem}
+}
+@media (max-width:23rem) {
+ html[lang=en] thead th:first-child {width:29%}
+ html[lang=en] thead th:last-child {width:28%}
+}
